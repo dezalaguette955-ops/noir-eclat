@@ -1,5 +1,6 @@
 /* =========================================================
-   NOIR ÉCLAT — Identité visuelle Luxe Éditorial + Espace Pro
+   NOIR ÉCLAT — Identité visuelle Luxe Éditorial
+   + Espace Pro (Admin/Vendeur) + Espace Client
    ========================================================= */
 
 :root{
@@ -18,6 +19,7 @@
   --ok:#9FD08C;
   --warn:#E9C877;
   --err:#E4436B;
+  --info:#8FC7E8;
   --serif:'Cormorant Garamond',Georgia,serif;
   --sans:'Jost',system-ui,-apple-system,sans-serif;
   --shadow:0 24px 60px rgba(0,0,0,.55);
@@ -108,12 +110,12 @@ h2{font-size:clamp(28px,4vw,44px)}
 .search-wrap{position:relative;display:flex;align-items:center}
 .search-ico{position:absolute;left:14px;width:16px;height:16px;color:var(--txt-dim);pointer-events:none}
 .search-wrap input{
-  width:230px;padding:11px 16px 11px 40px;border-radius:999px;
+  width:210px;padding:11px 16px 11px 40px;border-radius:999px;
   background:rgba(250,248,245,.06);border:1px solid var(--line-soft);
   color:var(--txt);outline:none;transition:.3s;
 }
 .search-wrap input::placeholder{color:rgba(250,248,245,.38)}
-.search-wrap input:focus{border-color:var(--or);background:rgba(212,175,55,.07);width:280px}
+.search-wrap input:focus{border-color:var(--or);background:rgba(212,175,55,.07);width:260px}
 
 .insta-link{
   width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
@@ -135,7 +137,6 @@ h2{font-size:clamp(28px,4vw,44px)}
 }
 .count-pill.show{transform:scale(1)}
 
-/* Bouton discret Espace Pro */
 .pro-link{
   display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;
   border:1px solid var(--line-soft);color:rgba(250,248,245,.5);
@@ -143,7 +144,7 @@ h2{font-size:clamp(28px,4vw,44px)}
 }
 .pro-link:hover{border-color:var(--or);color:var(--or-2)}
 .pro-link svg{width:14px;height:14px}
-.pro-link--mobile{margin-top:14px;justify-content:center;width:100%}
+.pro-link--mobile{margin-top:10px;justify-content:center;width:100%}
 
 .mobile-nav{
   display:none;flex-direction:column;padding:10px 26px 22px;
@@ -318,7 +319,7 @@ h2{font-size:clamp(28px,4vw,44px)}
 .brand--foot{margin-bottom:18px}
 .footer-brand p{font-size:13.5px;color:var(--txt-dim);margin-bottom:14px}
 .footer-contact a{color:var(--or-2);text-decoration:underline;text-underline-offset:3px}
-.footer-pro-row{margin-top:6px}
+.footer-pro-row{margin-top:6px;display:flex;flex-direction:column;gap:8px}
 .footer-col{display:flex;flex-direction:column;gap:11px}
 .footer-col h4{font-family:var(--serif);font-size:19px;color:var(--or-2);margin-bottom:6px;font-weight:600}
 .footer-col a{font-size:13.5px;color:var(--txt-dim);transition:.25s}
@@ -515,7 +516,7 @@ h2{font-size:clamp(28px,4vw,44px)}
 .wish-item .w-info b{font-family:var(--serif);font-size:16px;font-weight:600;display:block}
 .wish-item .w-info span{font-size:12px;color:var(--or-2)}
 
-/* ================= ESPACE PRO ================= */
+/* ================= ESPACE PRO & CLIENT ================= */
 .pro-overlay{
   position:fixed;inset:0;z-index:100;display:none;
   background:radial-gradient(1200px 700px at 80% -10%,rgba(212,175,55,.1),transparent 60%),var(--noir);
@@ -559,6 +560,12 @@ h2{font-size:clamp(28px,4vw,44px)}
 .chooser-card .c-ico{font-size:44px;display:block;margin-bottom:16px}
 .chooser-card h3{font-size:26px;color:var(--or-2);margin-bottom:10px}
 .chooser-card p{font-size:13.5px;color:var(--txt-dim);margin-bottom:24px}
+.chooser-card .pin-box{
+  display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:14px;
+  background:var(--or-soft);border:1px dashed var(--or);margin-bottom:20px;
+  font-family:var(--serif);font-size:22px;font-weight:700;color:var(--or-2);letter-spacing:.2em;
+}
+.chooser-card .demo-note{font-size:12px;color:var(--txt-dim);margin-bottom:18px}
 
 /* Auth */
 .auth-card{max-width:440px;margin:5vh auto;background:var(--noir-2);border:1px solid var(--line);border-radius:22px;padding:40px 36px}
@@ -583,6 +590,8 @@ h2{font-size:clamp(28px,4vw,44px)}
 .kpi .k-label{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--txt-dim);margin-bottom:10px}
 .kpi .k-value{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--or-2);line-height:1}
 .kpi .k-sub{font-size:11.5px;color:var(--txt-dim);margin-top:8px}
+.kpi .k-value.ne{color:var(--ok)}
+.kpi .k-value.vendeur{color:var(--info)}
 
 .pro-section{margin-bottom:40px}
 .pro-section > h3{font-size:22px;color:var(--or-2);margin-bottom:18px}
@@ -605,15 +614,15 @@ h2{font-size:clamp(28px,4vw,44px)}
 .pro-table .t-thumb img{width:100%;height:100%;object-fit:cover}
 .table-scroll{overflow-x:auto;border:1px solid var(--line-soft);border-radius:14px}
 
-/* Pills de statut */
+/* Pills */
 .pill{display:inline-block;font-size:11px;letter-spacing:.06em;padding:4px 12px;border-radius:999px;border:1px solid}
 .pill-wait{color:var(--warn);border-color:var(--warn);background:rgba(233,200,119,.08)}
 .pill-ok{color:var(--ok);border-color:var(--ok);background:rgba(159,208,140,.08)}
-.pill-ship{color:#8FC7E8;border-color:#8FC7E8;background:rgba(143,199,232,.08)}
+.pill-ship{color:var(--info);border-color:var(--info);background:rgba(143,199,232,.08)}
 .pill-done{color:var(--or-2);border-color:var(--or);background:var(--or-soft)}
 .pill-err{color:var(--err);border-color:var(--err);background:rgba(228,67,107,.08)}
 
-/* Boutons actions pro */
+/* Actions */
 .act-btn{
   padding:7px 14px;border-radius:999px;font-size:11.5px;letter-spacing:.06em;
   border:1px solid var(--line-soft);color:var(--txt-dim);transition:.25s;white-space:nowrap;
@@ -662,6 +671,50 @@ h2{font-size:clamp(28px,4vw,44px)}
 
 .empty-pro{text-align:center;color:var(--txt-dim);padding:40px;font-size:14px;border:1px dashed var(--line-soft);border-radius:14px}
 
+/* Commission box */
+.commission-box{
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;padding:18px;
+  background:var(--noir-3);border-radius:14px;border:1px solid var(--line-soft);margin-bottom:14px;
+}
+.commission-box .cb-cell{text-align:center}
+.commission-box .cb-label{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--txt-dim);margin-bottom:6px}
+.commission-box .cb-val{font-family:var(--serif);font-size:20px;font-weight:700}
+.commission-box .cb-val.total{color:var(--ivoire)}
+.commission-box .cb-val.commission{color:var(--or-2)}
+.commission-box .cb-val.net{color:var(--ok)}
+
+/* Client dashboard */
+.client-welcome{
+  background:linear-gradient(135deg,var(--noir-2),var(--noir-3));
+  border:1px solid var(--line);border-radius:22px;padding:34px;margin-bottom:30px;
+  display:flex;align-items:center;gap:24px;flex-wrap:wrap;
+}
+.client-avatar{
+  width:70px;height:70px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--or-2),var(--or));color:#1A1206;
+  font-family:var(--serif);font-size:28px;font-weight:700;flex-shrink:0;
+}
+.client-welcome h3{font-size:26px;color:var(--or-2);margin-bottom:4px}
+.client-welcome p{color:var(--txt-dim);font-size:14px}
+.client-welcome .tier-badge{
+  display:inline-block;margin-top:8px;padding:5px 16px;border-radius:999px;
+  background:var(--or-soft);border:1px solid var(--or);color:var(--or-2);
+  font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+}
+
+.rituel-card{
+  background:var(--noir-3);border:1px solid var(--line-soft);border-radius:16px;
+  padding:20px;margin-bottom:12px;
+}
+.rituel-card h4{font-family:var(--serif);font-size:18px;color:var(--or-2);margin-bottom:10px}
+.rituel-card .rituel-products{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+.rituel-card .rituel-product{
+  display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;background:var(--noir-2);
+}
+.rituel-card .rituel-product .cart-thumb{width:44px;height:44px;font-size:22px}
+.rituel-card .rituel-product b{font-family:var(--serif);font-size:14px;display:block}
+.rituel-card .rituel-product span{font-size:12px;color:var(--txt-dim)}
+
 /* ================= TOAST ================= */
 .toast{
   position:fixed;bottom:28px;left:50%;transform:translate(-50%,120px);z-index:120;
@@ -686,6 +739,7 @@ h2{font-size:clamp(28px,4vw,44px)}
   .search-wrap input:focus{width:210px}
   .pro-link span{display:none}
   .kpi-grid{grid-template-columns:repeat(3,1fr)}
+  .commission-box{grid-template-columns:1fr}
 }
 @media (max-width:860px){
   .product-grid{grid-template-columns:repeat(2,1fr)}
