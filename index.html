@@ -14,7 +14,7 @@
 </head>
 <body>
 
-  <!-- ================= HEADER STICKY ================= -->
+  <!-- ================= HEADER ================= -->
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
       <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu">
@@ -22,7 +22,7 @@
       </button>
 
       <a href="#accueil" class="brand" aria-label="Accueil Noir Éclat">
-        <span class="brand-logo" id="brandLogo">
+        <span class="brand-logo">
           <img src="logo-noir-eclat.png" alt="Logo Noir Éclat" onerror="this.closest('.brand-logo').classList.add('brand-logo--fallback')">
         </span>
         <span class="brand-name">Noir <em>Éclat</em></span>
@@ -41,18 +41,22 @@
           <svg viewBox="0 0 24 24" class="search-ico" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           <input type="search" id="searchInput" placeholder="Rechercher une huile, un parfum, une plante…" aria-label="Recherche instantanée">
         </div>
-        <a class="insta-link" href="https://instagram.com/oceane_apps" target="_blank" rel="noopener" aria-label="Vitrine Instagram @oceane_apps" title="Vitrine Instagram @oceane_apps">
+        <a class="insta-link" href="https://instagram.com/oceane_apps" target="_blank" rel="noopener" aria-label="Vitrine Instagram @oceane_apps" title="Instagram @oceane_apps">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
         </a>
         <button class="tool-btn" id="wishBtn" aria-label="Mes favoris">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.8-9.3-9.2C1.5 8 3.6 4.8 6.8 4.8c1.9 0 3.5 1 4.4 2.6l.8 1.3.8-1.3c.9-1.6 2.5-2.6 4.4-2.6 3.2 0 5.3 3.2 4.1 6.5-1.8 4.4-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
           <span class="count-pill" id="wishCount">0</span>
         </button>
+        <button class="tool-btn" id="accountBtn" aria-label="Mon Compte">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <span class="count-pill" id="accountPill" style="min-width:auto;padding:0 5px;font-size:10px">✦</span>
+        </button>
         <button class="tool-btn cart-btn" id="cartBtn" aria-label="Mon panier">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           <span class="count-pill" id="cartCount">0</span>
         </button>
-        <button class="pro-link" id="proLinkBtn" title="Espace Pro — Admin &amp; Marques">
+        <button class="pro-link" id="proLinkBtn" title="Espace Pro — Admin &amp; Vendeurs">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           <span>Espace Pro</span>
         </button>
@@ -67,14 +71,15 @@
       <a href="#boutique" data-univ="artdevivre">Art de Vivre &amp; Bien-être</a>
       <a href="#club">Club Éclat</a>
       <a href="#partenaire">Devenir Marque Partenaire</a>
-      <a href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">Vitrine Instagram @oceane_apps</a>
+      <a href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">✦ Vitrine Instagram @oceane_apps</a>
       <button class="pro-link pro-link--mobile" id="proLinkBtnMobile">Espace Pro — Admin &amp; Vendeurs</button>
+      <button class="pro-link pro-link--mobile" id="accountBtnMobile">Mon Compte Client</button>
     </div>
   </header>
 
   <main id="accueil">
 
-    <!-- ================= HÉRO ÉDITORIAL ================= -->
+    <!-- ================= HÉRO ================= -->
     <section class="hero">
       <svg class="hero-leaves hero-leaves--tl" viewBox="0 0 400 300" aria-hidden="true">
         <g fill="none" stroke="currentColor" stroke-width="1">
@@ -105,7 +110,7 @@
       </ul>
     </section>
 
-    <!-- ================= LES 5 UNIVERS ================= -->
+    <!-- ================= UNIVERS ================= -->
     <section class="universes" id="univers">
       <p class="section-kicker reveal">Notre curation</p>
       <h2 class="section-title reveal">Cinq univers, une exigence</h2>
@@ -161,7 +166,7 @@
       <p class="empty-msg" id="emptyMsg" hidden>Aucun produit ne correspond à votre recherche. Essayez « karité », « khamaré » ou « thiouraye ».</p>
     </section>
 
-    <!-- ================= BANDEAU DIAGNOSTIC ================= -->
+    <!-- ================= BANDEAUX ================= -->
     <section class="banner banner-quiz reveal">
       <div class="banner-text">
         <p class="section-kicker">Signature</p>
@@ -171,7 +176,6 @@
       <button class="btn btn-gold" id="quizOpenBtn">Commencer le diagnostic</button>
     </section>
 
-    <!-- ================= BANDEAU COFFRET ================= -->
     <section class="banner banner-box reveal">
       <div class="banner-text">
         <p class="section-kicker">Atelier</p>
@@ -181,7 +185,7 @@
       <button class="btn btn-gold" id="boxOpenBtn">Composer un coffret</button>
     </section>
 
-    <!-- ================= CLUB ÉCLAT ================= -->
+    <!-- ================= CLUB ================= -->
     <section class="club" id="club">
       <p class="section-kicker reveal">Fidélité</p>
       <h2 class="section-title reveal">Le Club <em>Éclat</em></h2>
@@ -216,7 +220,7 @@
       </div>
     </section>
 
-    <!-- ================= DEVENIR MARQUE PARTENAIRE ================= -->
+    <!-- ================= PARTENAIRE ================= -->
     <section class="partner" id="partenaire">
       <div class="partner-intro">
         <p class="section-kicker">Créateurs &amp; artisans</p>
@@ -263,6 +267,10 @@
           <button class="pro-link" id="proLinkBtnFoot">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
             <span>Espace Pro — Admin &amp; Vendeurs</span>
+          </button>
+          <button class="pro-link" id="accountBtnFoot" style="margin-top:8px">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>Mon Compte Client</span>
           </button>
         </div>
       </div>
@@ -313,7 +321,7 @@
     </div>
   </aside>
 
-  <!-- ================= MODALES ================= -->
+  <!-- ================= MODALES BOUTIQUE ================= -->
   <div class="modal" id="quickModal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel modal-quick" role="dialog" aria-modal="true"><div id="quickContent"></div></div>
@@ -367,6 +375,24 @@
         </div>
       </header>
       <div class="pro-body" id="proBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= ESPACE CLIENT ================= -->
+  <div class="pro-overlay" id="clientOverlay" aria-hidden="true">
+    <div class="pro-shell">
+      <header class="pro-head">
+        <div class="pro-brand">
+          <span class="brand-logo"><img src="logo-noir-eclat.png" alt="" onerror="this.closest('.brand-logo').classList.add('brand-logo--fallback')"></span>
+          <span class="pro-brand-txt">Noir <em>Éclat</em><small id="clientRoleTag">Mon Compte</small></span>
+        </div>
+        <nav class="pro-tabs" id="clientTabs"></nav>
+        <div class="pro-actions">
+          <button class="pro-btn ghost hidden" id="clientLogout">Déconnexion</button>
+          <button class="icon-close" id="clientClose" aria-label="Fermer mon compte">✕</button>
+        </div>
+      </header>
+      <div class="pro-body" id="clientBody"></div>
     </div>
   </div>
 
