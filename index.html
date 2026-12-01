@@ -41,6 +41,9 @@
           <svg viewBox="0 0 24 24" class="search-ico" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           <input type="search" id="searchInput" placeholder="Rechercher une huile, un parfum, une plante…" aria-label="Recherche instantanée">
         </div>
+        <a class="insta-link" href="https://instagram.com/oceane_apps" target="_blank" rel="noopener" aria-label="Vitrine Instagram @oceane_apps" title="Vitrine Instagram @oceane_apps">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
+        </a>
         <button class="tool-btn" id="wishBtn" aria-label="Mes favoris">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.8-9.3-9.2C1.5 8 3.6 4.8 6.8 4.8c1.9 0 3.5 1 4.4 2.6l.8 1.3.8-1.3c.9-1.6 2.5-2.6 4.4-2.6 3.2 0 5.3 3.2 4.1 6.5-1.8 4.4-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
           <span class="count-pill" id="wishCount">0</span>
@@ -49,10 +52,13 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           <span class="count-pill" id="cartCount">0</span>
         </button>
+        <button class="pro-link" id="proLinkBtn" title="Espace Pro — Admin &amp; Marques">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <span>Espace Pro</span>
+        </button>
       </div>
     </div>
 
-    <!-- Menu mobile -->
     <div class="mobile-nav" id="mobileNav">
       <a href="#boutique" data-univ="peau">Soins Peau &amp; Cheveux</a>
       <a href="#boutique" data-univ="intime">Rituels Intimes &amp; Plantes</a>
@@ -61,6 +67,8 @@
       <a href="#boutique" data-univ="artdevivre">Art de Vivre &amp; Bien-être</a>
       <a href="#club">Club Éclat</a>
       <a href="#partenaire">Devenir Marque Partenaire</a>
+      <a href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">Vitrine Instagram @oceane_apps</a>
+      <button class="pro-link pro-link--mobile" id="proLinkBtnMobile">Espace Pro — Admin &amp; Vendeurs</button>
     </div>
   </header>
 
@@ -127,6 +135,10 @@
           <h3>Art de Vivre &amp; Bien-être</h3>
           <p>Infusions bio, bijoux fins artisanaux, gua sha &amp; accessoires de détente.</p>
         </button>
+      </div>
+      <div class="vitrine-cta reveal">
+        <p>Suivez la maison au quotidien — coulisses, nouveautés &amp; rituels :</p>
+        <a class="btn btn-outline btn-sm" href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">✦ Vitrine Instagram @oceane_apps</a>
       </div>
     </section>
 
@@ -213,8 +225,12 @@
         <ul class="partner-list reveal">
           <li>📸 Shooting produit &amp; fiche éditoriale offerts à la labellisation</li>
           <li>🚚 Tournées de livraison hebdomadaires</li>
-          <li>🤝 Commission transparente, sans frais d'entrée</li>
+          <li>🤝 Commission transparente de 15 %, sans frais d'entrée</li>
         </ul>
+        <div class="partner-ctas reveal">
+          <button class="btn btn-gold" id="sellerJoinBtn">Créer mon espace Vendeur</button>
+          <a class="btn btn-outline" data-wa="Bonjour, je souhaite proposer ma marque de beauté naturelle sur Noir Éclat. Quelle est la marche à suivre pour un partenariat ?" href="#">✦ Écrire à la Direction (WhatsApp)</a>
+        </div>
       </div>
       <form class="partner-form reveal" id="partnerForm">
         <h3>Candidater</h3>
@@ -224,6 +240,7 @@
         <label>WhatsApp<input type="tel" id="pfPhone" required placeholder="77 000 00 00"></label>
         <label>Vos produits<textarea id="pfProducts" rows="3" placeholder="Décrivez en 2 lignes votre gamme…"></textarea></label>
         <button type="submit" class="btn btn-gold btn-full">Envoyer ma candidature</button>
+        <p class="form-hint">Votre candidature est transmise à la Direction sur WhatsApp pour validation.</p>
       </form>
     </section>
   </main>
@@ -237,7 +254,17 @@
           <span class="brand-name">Noir <em>Éclat</em></span>
         </a>
         <p>Concept-store de beauté, parfums &amp; bien-être afro-chic. Une sélection exigeante, une livraison 100 % discrète.</p>
-        <p class="footer-contact">WhatsApp : <a href="https://wa.me/221777689603" target="_blank" rel="noopener">+221 77 768 96 03</a><br>Instagram : <a href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">@oceane_apps</a></p>
+        <p class="footer-contact">
+          Commandes &amp; service client : <a data-wa="Bonjour Noir Éclat, j'ai une question sur ma commande / mes produits." href="#">WhatsApp Business</a><br>
+          Partenariats &amp; Marques : <a data-wa="Bonjour, je souhaite discuter d'un partenariat marque avec la Direction de Noir Éclat." href="#">WhatsApp Direction</a><br>
+          Instagram : <a href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">@oceane_apps</a>
+        </p>
+        <div class="footer-pro-row">
+          <button class="pro-link" id="proLinkBtnFoot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>Espace Pro — Admin &amp; Vendeurs</span>
+          </button>
+        </div>
       </div>
       <div class="footer-col">
         <h4>Univers</h4>
@@ -253,6 +280,7 @@
         <a href="#partenaire">Marques partenaires</a>
         <a href="#" id="footQuizBtn">Diagnostic rituel</a>
         <a href="#" id="footBoxBtn">Coffret cadeau</a>
+        <a href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">Vitrine Instagram</a>
       </div>
       <div class="footer-col footer-news">
         <h4>La lettre Éclat</h4>
@@ -285,13 +313,12 @@
     </div>
   </aside>
 
-  <!-- ================= MODALE FICHE PRODUIT ================= -->
+  <!-- ================= MODALES ================= -->
   <div class="modal" id="quickModal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel modal-quick" role="dialog" aria-modal="true"><div id="quickContent"></div></div>
   </div>
 
-  <!-- ================= MODALE FAVORIS ================= -->
   <div class="modal" id="wishModal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="wishTitle">
@@ -300,7 +327,6 @@
     </div>
   </div>
 
-  <!-- ================= MODALE DIAGNOSTIC ================= -->
   <div class="modal" id="quizModal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel modal-quiz" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
@@ -310,7 +336,6 @@
     </div>
   </div>
 
-  <!-- ================= MODALE COFFRET ================= -->
   <div class="modal" id="boxModal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel modal-box" role="dialog" aria-modal="true" aria-labelledby="boxTitle">
@@ -319,12 +344,29 @@
     </div>
   </div>
 
-  <!-- ================= MODALE CHECKOUT ================= -->
   <div class="modal" id="checkoutModal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="coTitle">
       <div class="modal-head"><h2 id="coTitle">Finaliser ma commande</h2><button class="icon-close" data-close>✕</button></div>
       <div class="modal-body" id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= ESPACE PRO (Admin + Vendeur) ================= -->
+  <div class="pro-overlay" id="proOverlay" aria-hidden="true">
+    <div class="pro-shell">
+      <header class="pro-head">
+        <div class="pro-brand">
+          <span class="brand-logo"><img src="logo-noir-eclat.png" alt="" onerror="this.closest('.brand-logo').classList.add('brand-logo--fallback')"></span>
+          <span class="pro-brand-txt">Noir <em>Éclat</em><small id="proRoleTag">Espace Pro</small></span>
+        </div>
+        <nav class="pro-tabs" id="proTabs"></nav>
+        <div class="pro-actions">
+          <button class="pro-btn ghost hidden" id="proLogout">Déconnexion</button>
+          <button class="icon-close" id="proClose" aria-label="Fermer l'espace pro">✕</button>
+        </div>
+      </header>
+      <div class="pro-body" id="proBody"></div>
     </div>
   </div>
 
