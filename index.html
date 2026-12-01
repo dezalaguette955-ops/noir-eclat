@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NOIR ÉCLAT — Concept-Store Beauté, Parfums & Bien-être Afro-Chic</title>
+  <meta name="description" content="Concept-store de luxe : soins naturels, rituels intimes 100 % botaniques, parfums, thiouraye, maquillage et art de vivre afro-chic. Livraison 100 % discrète à Dakar et dans les régions.">
+  <meta name="theme-color" content="#0B0B0C">
+  <link rel="icon" type="image/png" href="logo-noir-eclat.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER STICKY ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#accueil" class="brand" aria-label="Accueil Noir Éclat">
+        <span class="brand-logo" id="brandLogo">
+          <img src="logo-noir-eclat.png" alt="Logo Noir Éclat" onerror="this.closest('.brand-logo').classList.add('brand-logo--fallback')">
+        </span>
+        <span class="brand-name">Noir <em>Éclat</em></span>
+      </a>
+
+      <nav class="top-nav" id="topNav" aria-label="Univers">
+        <a href="#boutique" data-univ="peau">Soins Peau &amp; Cheveux</a>
+        <a href="#boutique" data-univ="intime">Rituels Intimes</a>
+        <a href="#boutique" data-univ="senteurs">Parfums &amp; Encens</a>
+        <a href="#boutique" data-univ="maquillage">Maquillage</a>
+        <a href="#boutique" data-univ="artdevivre">Art de Vivre</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" class="search-ico" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input type="search" id="searchInput" placeholder="Rechercher une huile, un parfum, une plante…" aria-label="Recherche instantanée">
+        </div>
+        <button class="tool-btn" id="wishBtn" aria-label="Mes favoris">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.8-9.3-9.2C1.5 8 3.6 4.8 6.8 4.8c1.9 0 3.5 1 4.4 2.6l.8 1.3.8-1.3c.9-1.6 2.5-2.6 4.4-2.6 3.2 0 5.3 3.2 4.1 6.5-1.8 4.4-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span class="count-pill" id="wishCount">0</span>
+        </button>
+        <button class="tool-btn cart-btn" id="cartBtn" aria-label="Mon panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <span class="count-pill" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#boutique" data-univ="peau">Soins Peau &amp; Cheveux</a>
+      <a href="#boutique" data-univ="intime">Rituels Intimes &amp; Plantes</a>
+      <a href="#boutique" data-univ="senteurs">Parfums, Encens &amp; Senteurs</a>
+      <a href="#boutique" data-univ="maquillage">Maquillage &amp; Accessoires</a>
+      <a href="#boutique" data-univ="artdevivre">Art de Vivre &amp; Bien-être</a>
+      <a href="#club">Club Éclat</a>
+      <a href="#partenaire">Devenir Marque Partenaire</a>
+    </div>
+  </header>
+
+  <main id="accueil">
+
+    <!-- ================= HÉRO ÉDITORIAL ================= -->
+    <section class="hero">
+      <svg class="hero-leaves hero-leaves--tl" viewBox="0 0 400 300" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M400 0C300 40 240 90 200 160"/><path d="M400 20C310 55 255 105 218 172"/>
+          <path d="M400 45C320 75 272 122 240 185"/><path d="M400 75C332 100 292 142 264 200"/>
+          <path d="M400 110C345 130 312 166 290 218"/>
+        </g>
+      </svg>
+      <svg class="hero-leaves hero-leaves--br" viewBox="0 0 400 300" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M0 300C100 260 160 210 200 140"/><path d="M0 280C90 245 145 195 182 128"/>
+          <path d="M0 255C80 225 128 178 160 115"/><path d="M0 225C68 200 108 158 136 100"/>
+          <path d="M0 190C55 170 88 134 110 82"/>
+        </g>
+      </svg>
+
+      <p class="hero-kicker">Concept-Store Sélectif · Dakar &amp; Sénégal</p>
+      <h1 class="hero-title">L'excellence de la beauté,<br><em>des senteurs et des rituels naturels</em></h1>
+      <p class="hero-sub">Une sélection éditoriale exigeante : soins précieux, botanique intime 100 % naturelle, parfums de niche et thiouraye raffiné. Livraison 100 % discrète.</p>
+      <div class="hero-cta">
+        <a href="#boutique" class="btn btn-gold">Explorer la sélection</a>
+        <button class="btn btn-outline" id="heroQuizBtn">Faire mon diagnostic rituel</button>
+      </div>
+      <ul class="hero-trust">
+        <li>✦ Paiement Wave · Orange Money</li>
+        <li>✦ Livraison Dakar &amp; régions</li>
+        <li>✦ Emballage neutre &amp; soigné</li>
+      </ul>
+    </section>
+
+    <!-- ================= LES 5 UNIVERS ================= -->
+    <section class="universes" id="univers">
+      <p class="section-kicker reveal">Notre curation</p>
+      <h2 class="section-title reveal">Cinq univers, une exigence</h2>
+      <div class="uni-grid">
+        <button class="uni-card reveal" data-univ="peau">
+          <span class="uni-ico">🌿</span>
+          <h3>Soins Peau &amp; Cheveux</h3>
+          <p>Huiles précieuses de baobab, moringa, karité brut, sérums éclat &amp; rituels capillaires texturés.</p>
+        </button>
+        <button class="uni-card reveal" data-univ="intime">
+          <span class="uni-ico">🌸</span>
+          <h3>Rituels Intimes &amp; Plantes</h3>
+          <p>100 % botanique — khamaré, goyavier, nep-nep — pour le bien-être féminin, sans gel ni chimie.</p>
+        </button>
+        <button class="uni-card reveal" data-univ="senteurs">
+          <span class="uni-ico">🪔</span>
+          <h3>Parfums, Encens &amp; Senteurs</h3>
+          <p>Thiouraye raffiné en pot de verre, parfums de niche, brumes corporelles &amp; bougies.</p>
+        </button>
+        <button class="uni-card reveal" data-univ="maquillage">
+          <span class="uni-ico">💄</span>
+          <h3>Maquillage &amp; Accessoires</h3>
+          <p>Teints lumineux, huiles à lèvres, foulards satin, pinceaux &amp; trousses d'exception.</p>
+        </button>
+        <button class="uni-card reveal" data-univ="artdevivre">
+          <span class="uni-ico">🕯️</span>
+          <h3>Art de Vivre &amp; Bien-être</h3>
+          <p>Infusions bio, bijoux fins artisanaux, gua sha &amp; accessoires de détente.</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= BOUTIQUE ================= -->
+    <section class="shop" id="boutique">
+      <p class="section-kicker reveal">La boutique</p>
+      <h2 class="section-title reveal">La Sélection <em>Noir Éclat</em></h2>
+
+      <div class="filter-bar reveal">
+        <button class="chip is-active" data-filter="all">Tout voir</button>
+        <button class="chip" data-filter="peau">Soins Peau &amp; Cheveux</button>
+        <button class="chip" data-filter="intime">Rituels Intimes</button>
+        <button class="chip" data-filter="senteurs">Parfums &amp; Senteurs</button>
+        <button class="chip" data-filter="maquillage">Maquillage</button>
+        <button class="chip" data-filter="artdevivre">Art de Vivre</button>
+        <span class="results-count" id="resultsCount"></span>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-msg" id="emptyMsg" hidden>Aucun produit ne correspond à votre recherche. Essayez « karité », « khamaré » ou « thiouraye ».</p>
+    </section>
+
+    <!-- ================= BANDEAU DIAGNOSTIC ================= -->
+    <section class="banner banner-quiz reveal">
+      <div class="banner-text">
+        <p class="section-kicker">Signature</p>
+        <h2>Diagnostic Éclat &amp; Rituel <em>sur mesure</em></h2>
+        <p>3 questions, 30 secondes : notre curateur compose votre routine personnalisée de 3 produits, avec <strong>−10 %</strong> sur l'ensemble du rituel.</p>
+      </div>
+      <button class="btn btn-gold" id="quizOpenBtn">Commencer le diagnostic</button>
+    </section>
+
+    <!-- ================= BANDEAU COFFRET ================= -->
+    <section class="banner banner-box reveal">
+      <div class="banner-text">
+        <p class="section-kicker">Atelier</p>
+        <h2>Composer mon <em>Coffret Cadeau</em></h2>
+        <p>Choisissez un écrin Noir &amp; Or ou Ivoire, sélectionnez 3 produits, ajoutez votre message pour la carte dorée. Nous emballons, vous offrez.</p>
+      </div>
+      <button class="btn btn-gold" id="boxOpenBtn">Composer un coffret</button>
+    </section>
+
+    <!-- ================= CLUB ÉCLAT ================= -->
+    <section class="club" id="club">
+      <p class="section-kicker reveal">Fidélité</p>
+      <h2 class="section-title reveal">Le Club <em>Éclat</em></h2>
+      <div class="club-grid">
+        <div class="club-card reveal">
+          <span class="club-tier">Ivoire</span>
+          <h3>Dès la 1<sup>re</sup> commande</h3>
+          <ul>
+            <li>−5 % sur votre anniversaire</li>
+            <li>Accès aux avant-premières</li>
+            <li>Conseils rituels par WhatsApp</li>
+          </ul>
+        </div>
+        <div class="club-card club-card--featured reveal">
+          <span class="club-tier">Champagne</span>
+          <h3>Dès 100 000 FCFA cumulés</h3>
+          <ul>
+            <li>Livraison offerte à vie sur Dakar</li>
+            <li>Coffret découverte offert (trimestre)</li>
+            <li>−10 % permanent sur les Best-sellers</li>
+          </ul>
+        </div>
+        <div class="club-card reveal">
+          <span class="club-tier">Or Noir</span>
+          <h3>Sur invitation</h3>
+          <ul>
+            <li>Curatrice personnelle &amp; diagnostics VIP</li>
+            <li>Éditions limitées réservées</li>
+            <li>Ateliers thiouraye &amp; parfums privés</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DEVENIR MARQUE PARTENAIRE ================= -->
+    <section class="partner" id="partenaire">
+      <div class="partner-intro">
+        <p class="section-kicker">Créateurs &amp; artisans</p>
+        <h2 class="section-title reveal">Devenir <em>Marque Partenaire</em></h2>
+        <p class="reveal">Noir Éclat est un concept-store <strong>sur sélection</strong>. Nous accompagnons les marques sénégalaises et africaines de beauté naturelle : mise en lumière éditoriale, photos professionnelles, logistique Dakar &amp; régions, paiement Wave / Orange Money.</p>
+        <ul class="partner-list reveal">
+          <li>📸 Shooting produit &amp; fiche éditoriale offerts à la labellisation</li>
+          <li>🚚 Tournées de livraison hebdomadaires</li>
+          <li>🤝 Commission transparente, sans frais d'entrée</li>
+        </ul>
+      </div>
+      <form class="partner-form reveal" id="partnerForm">
+        <h3>Candidater</h3>
+        <label>Nom complet<input type="text" id="pfName" required placeholder="Ex. Aïssatou Diop"></label>
+        <label>Nom de la marque<input type="text" id="pfBrand" required placeholder="Ex. Terre de Baobab"></label>
+        <label>Ville<input type="text" id="pfCity" required placeholder="Ex. Dakar"></label>
+        <label>WhatsApp<input type="tel" id="pfPhone" required placeholder="77 000 00 00"></label>
+        <label>Vos produits<textarea id="pfProducts" rows="3" placeholder="Décrivez en 2 lignes votre gamme…"></textarea></label>
+        <button type="submit" class="btn btn-gold btn-full">Envoyer ma candidature</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#accueil" class="brand brand--foot">
+          <span class="brand-logo"><img src="logo-noir-eclat.png" alt="" onerror="this.closest('.brand-logo').classList.add('brand-logo--fallback')"></span>
+          <span class="brand-name">Noir <em>Éclat</em></span>
+        </a>
+        <p>Concept-store de beauté, parfums &amp; bien-être afro-chic. Une sélection exigeante, une livraison 100 % discrète.</p>
+        <p class="footer-contact">WhatsApp : <a href="https://wa.me/221777689603" target="_blank" rel="noopener">+221 77 768 96 03</a><br>Instagram : <a href="https://instagram.com/oceane_apps" target="_blank" rel="noopener">@oceane_apps</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Univers</h4>
+        <a href="#boutique" data-univ="peau">Soins Peau &amp; Cheveux</a>
+        <a href="#boutique" data-univ="intime">Rituels Intimes</a>
+        <a href="#boutique" data-univ="senteurs">Parfums &amp; Encens</a>
+        <a href="#boutique" data-univ="maquillage">Maquillage</a>
+        <a href="#boutique" data-univ="artdevivre">Art de Vivre</a>
+      </div>
+      <div class="footer-col">
+        <h4>La Maison</h4>
+        <a href="#club">Club Éclat</a>
+        <a href="#partenaire">Marques partenaires</a>
+        <a href="#" id="footQuizBtn">Diagnostic rituel</a>
+        <a href="#" id="footBoxBtn">Coffret cadeau</a>
+      </div>
+      <div class="footer-col footer-news">
+        <h4>La lettre Éclat</h4>
+        <p>Rituels, nouveautés &amp; éditions limitées. Une fois par mois, jamais plus.</p>
+        <form id="newsForm">
+          <input type="email" id="newsEmail" placeholder="Votre e-mail" required aria-label="Votre e-mail">
+          <button type="submit" class="btn btn-gold">S'inscrire</button>
+        </form>
+        <p class="footer-pay">Wave · Orange Money · Paiement à la livraison</p>
+      </div>
+    </div>
+    <p class="footer-bottom">© <span id="year"></span> Noir Éclat — Fait avec élégance à Dakar. Tous droits réservés.</p>
+  </footer>
+
+  <!-- ================= TIROIR PANIER ================= -->
+  <aside class="drawer" id="cartDrawer" aria-label="Mon panier" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Mon panier</h2>
+      <button class="icon-close" data-close-cart aria-label="Fermer">✕</button>
+    </div>
+    <div class="ship-progress" id="shipProgress">
+      <div class="ship-bar"><i id="shipBarFill"></i></div>
+      <p id="shipMsg"></p>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="totals" id="cartTotals"></div>
+      <button class="btn btn-gold btn-full" id="checkoutBtn">Passer commande</button>
+      <p class="discreet-note">🤫 Livraison 100 % discrète — emballage neutre et soigné.</p>
+    </div>
+  </aside>
+
+  <!-- ================= MODALE FICHE PRODUIT ================= -->
+  <div class="modal" id="quickModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel modal-quick" role="dialog" aria-modal="true"><div id="quickContent"></div></div>
+  </div>
+
+  <!-- ================= MODALE FAVORIS ================= -->
+  <div class="modal" id="wishModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="wishTitle">
+      <div class="modal-head"><h2 id="wishTitle">Mes Favoris</h2><button class="icon-close" data-close>✕</button></div>
+      <div class="modal-body" id="wishBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= MODALE DIAGNOSTIC ================= -->
+  <div class="modal" id="quizModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel modal-quiz" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+      <div class="modal-head"><h2 id="quizTitle">Diagnostic Éclat &amp; Rituel</h2><button class="icon-close" data-close>✕</button></div>
+      <div class="quiz-steps" id="quizSteps"></div>
+      <div class="modal-body" id="quizBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= MODALE COFFRET ================= -->
+  <div class="modal" id="boxModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel modal-box" role="dialog" aria-modal="true" aria-labelledby="boxTitle">
+      <div class="modal-head"><h2 id="boxTitle">Composer mon Coffret Cadeau</h2><button class="icon-close" data-close>✕</button></div>
+      <div class="modal-body" id="boxBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= MODALE CHECKOUT ================= -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+      <div class="modal-head"><h2 id="coTitle">Finaliser ma commande</h2><button class="icon-close" data-close>✕</button></div>
+      <div class="modal-body" id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
